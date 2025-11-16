@@ -1,0 +1,65 @@
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Archivos de entorno
+.env
+.env.backup
+.env.production
+.env.local
+
+# Directorios de dependencias
+final-app/vendor/
+final-app/node_modules/
+ml-services/__pycache__/
+ml-services/venv/
+ml-services/.venv/
+ml-services/*.pyc
+ml-services/*.pyo
+ml-services/*.pyd
+
+# Archivos de Laravel
+final-app/storage/*.key
+final-app/storage/logs/*.log
+final-app/storage/framework/cache/*
+final-app/storage/framework/sessions/*
+final-app/storage/framework/views/*
+final-app/bootstrap/cache/*
+final-app/public/build/
+final-app/public/hot
+final-app/.phpunit.cache/
+final-app/.phpunit.result.cache
+
+# Base de datos SQLite
+final-app/database/*.sqlite
+final-app/database/*.sqlite-journal
+
+# Archivos de IDE
+.vscode/
+.idea/
+.fleet/
+.phpactor.json
+
+# Archivos de logs
+*.log
+logs/
+
+# Archivos temporales
+*.tmp
+*.temp
+.cache/
+
+# Archivos de modelos ML (pueden ser grandes)
+ml-services/models/*.pkl
+ml-services/models/*.joblib
+ml-services/models/*.h5
+ml-services/models/*.pt
+ml-services/models/*.onnx
+
+# Archivos de uploads (opcional, descomentar si no quieres subir archivos subidos)
+# final-app/storage/app/private/*
+# final-app/storage/app/public/*
+
